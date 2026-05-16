@@ -213,4 +213,4 @@ class Modele:
     def fermer_connexion(self):
         if self.conn:
             self.conn.close()
-            print("🔒 Connexion fermée")
+            print("🔒 Connexion fermée")# Trigger unique
